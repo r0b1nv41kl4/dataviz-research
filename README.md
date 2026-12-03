@@ -13,8 +13,9 @@ Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimal
 <!-- Andke projektile esialgne tööpealkiri. -->
 
 ### 2. Tiimiliikmed
-
-<!-- Kirjutage siia oma 2–3 tiimiliikme nimed. -->
+Robin Vaikla
+Patricia Jõgi
+Diana Bohutska
 
 ### 3. Uuritav teema
 
