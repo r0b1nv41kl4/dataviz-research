@@ -13,8 +13,8 @@ Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimal
 <!-- Andke projektile esialgne tööpealkiri. -->
 
 ### 2. Tiimiliikmed
-Robin Vaikla
-Patricia Jõgi
+Robin Vaikla,
+Patricia Jõgi,
 Diana Bohutska
 
 ### 3. Uuritav teema
