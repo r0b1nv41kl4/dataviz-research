@@ -10,7 +10,7 @@ Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimal
 
 ### 1. Projekti pealkiri
 
-<!-- Andke projektile esialgne tööpealkiri. -->
+Noorte inimeste palgad vs. Vanemate inimeste palgad
 
 ### 2. Tiimiliikmed
 Robin Vaikla,
@@ -19,22 +19,20 @@ Diana Bohutska
 
 ### 3. Uuritav teema
 
-<!-- Milline teema hakkas teile andmeridu vaadates huvi pakkuma? -->
+Eesti maakondade keskmised palgad
 
 ### 4. Peamine uurimisküsimus
 
-<!-- Mida tahaksite nende andmete põhjal teada saada? Kirjutage üks esialgne küsimus. -->
+Kuidas erinevad nooremate palgad vanemate inimeste palgadest?
 
 ### 5. Täiendavad uurimisküsimused
 
-<!-- Pange kirja vähemalt üks võimalik lisaküsimus. -->
+Kas nooremate/vanemate palgad sõltuvad soost?
 
 ### 6. Kaalutud andmeallikad
 
-<!-- Asendage näidisread vähemalt kahe vaadatud andmeallika nime ja URL-iga. -->
-
-- Allika nimi – URL
-- Allika nimi – URL
+Palgarakendus - https://palgad.stat.ee/
+Noorte statistika - https://www.stat.ee/et/noored
 
 ## Edaspidi
 
