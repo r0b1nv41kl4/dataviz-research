@@ -19,7 +19,7 @@ Diana Bohutska
 
 ### 3. Uuritav teema
 
-Eesti maakondade keskmised palgad
+Noorte palgad ja vanemate palgad
 
 ### 4. Peamine uurimisküsimus
 
